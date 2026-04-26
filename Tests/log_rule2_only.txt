@@ -1,0 +1,2 @@
+time=12:00:01 pid=20 event=exec path=/bin/bash
+time=12:00:02 pid=20 event=network_connect dst=8.8.8.8 port=53

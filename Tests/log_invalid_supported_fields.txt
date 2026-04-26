@@ -1,0 +1,6 @@
+time=12:00:01 pid=90 event=exec path=
+time=12:00:02 pid=90 event=file_open path=
+time=12:00:03 pid=90 event=network_connect dst=1.1.1.1 port=
+time=12:00:04 pid=90 event=network_connect dst= port=443
+time=12:00:05 pid=90 event=exec path=/bin/bash
+time=12:00:06 pid=90 event=network_connect dst=1.1.1.1 port=443

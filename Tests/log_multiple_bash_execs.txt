@@ -1,0 +1,4 @@
+time=12:00:01 pid=80 event=exec path=/bin/bash
+time=12:00:02 pid=80 event=exec path=/bin/bash
+time=12:00:03 pid=80 event=file_open path=/etc/shadow
+time=12:00:04 pid=80 event=network_connect dst=9.9.9.9 port=443

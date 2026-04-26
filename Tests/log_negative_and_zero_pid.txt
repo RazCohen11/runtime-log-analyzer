@@ -1,0 +1,4 @@
+time=12:00:01 pid=0 event=exec path=/bin/bash
+time=12:00:02 pid=-1 event=exec path=/bin/bash
+time=12:00:03 pid=100 event=exec path=/bin/bash
+time=12:00:04 pid=100 event=file_open path=/etc/shadow

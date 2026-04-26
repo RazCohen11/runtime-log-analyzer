@@ -1,0 +1,4 @@
+time=12:00:01 pid=1 event=heartbeat status=ok
+time=12:00:02 pid=2 event=telemetry value=42
+time=12:00:03 pid=3 event=debug msg=test
+time=12:00:04 pid=4 event=metric value=100

@@ -1,0 +1,10 @@
+time=12:01:01 pid=301 event=exec path=/bin/bash
+time=12:01:02 pid=401 event=exec path=/usr/bin/python
+time=12:01:03 pid=301 event=network_connect dst=8.8.8.8 port=53
+time=12:01:04 pid=401 event=debug message=startup
+time=12:01:05 pid=401 event=file_open path=/tmp/script.py
+time=12:01:06 pid=501 event=exec path=/bin/bash
+time=12:01:07 pid=601 event=heartbeat status=alive
+time=12:01:08 pid=501 event=file_open path=/etc/shadow
+time=12:01:09 pid=301 event=metric value=7
+time=12:01:10 pid=701 event=network_connect dst=9.9.9.9 port=443

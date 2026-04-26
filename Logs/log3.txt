@@ -1,0 +1,10 @@
+time=12:02:01 pid=100 event=exec path=/bin/bash
+time=12:02:02 pid=200 event=exec path=/usr/bin/python
+time=12:02:03 pid=100 event=network_connect dst=8.8.8.8 port=53
+time=12:02:04 pid=100 event=network_connect dst=1.1.1.1 port=443
+time=12:02:05 pid=200 event=file_open path=/etc/shadow
+time=12:02:06 pid=100 event=file_open path=/etc/shadow
+time=12:02:07 pid=100 event=heartbeat status=ok
+time=12:02:08 pid=100 event=file_open path=/etc/shadow
+time=12:02:09 pid=300 event=unknown foo=bar
+time=12:02:10 pid=100 event=network_connect dst=4.4.4.4 port=80

@@ -1,0 +1,10 @@
+time=12:00:01 pid=101 event=exec path=/bin/bash
+time=12:00:02 pid=abc event=exec path=/bin/bash
+time=12:00:03 event=file_open path=/etc/shadow
+time=12:00:04 pid=202 event=file_open
+time=12:00:05 pid=202 event=network_connect dst=1.1.1.1 port=443
+time=12:00:06 pid=202 event=unknown foo=bar
+time=12:00:07 pid=202 event=network_connect dst=1.1.1.1 port=abc
+badtokenwithoutseparator
+
+time=12:00:08 pid=202 event=file_open path=/etc/shadow

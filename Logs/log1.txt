@@ -1,0 +1,12 @@
+time=12:00:01 pid=101 event=exec path=/usr/bin/nginx
+time=12:00:02 pid=101 event=file_open path=/etc/nginx/nginx.conf
+time=12:00:03 pid=101 event=network_connect dst=10.0.0.10 port=443
+time=12:00:04 pid=101 event=heartbeat status=ok
+time=12:00:05 pid=202 event=exec path=/bin/bash
+time=12:00:06 pid=202 event=file_open path=/home/user/.bashrc
+time=12:00:07 pid=202 event=network_connect dst=1.1.1.1 port=443
+time=12:00:08 pid=303 event=exec path=/usr/bin/python
+time=12:00:09 pid=303 event=file_open path=/tmp/script.py
+time=12:00:10 pid=404 event=exec path=/bin/bash
+time=12:00:11 pid=404 event=file_open path=/etc/shadow
+time=12:00:12 pid=505 event=telemetry value=42

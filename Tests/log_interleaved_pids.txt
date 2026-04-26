@@ -1,0 +1,6 @@
+time=12:00:01 pid=50 event=exec path=/bin/bash
+time=12:00:02 pid=60 event=exec path=/usr/bin/python
+time=12:00:03 pid=60 event=network_connect dst=8.8.8.8 port=53
+time=12:00:04 pid=50 event=file_open path=/etc/shadow
+time=12:00:05 pid=60 event=file_open path=/etc/shadow
+time=12:00:06 pid=50 event=network_connect dst=1.1.1.1 port=443

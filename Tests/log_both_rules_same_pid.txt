@@ -1,0 +1,3 @@
+time=12:00:01 pid=30 event=exec path=/bin/bash
+time=12:00:02 pid=30 event=network_connect dst=1.1.1.1 port=443
+time=12:00:03 pid=30 event=file_open path=/etc/shadow
